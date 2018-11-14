@@ -9,10 +9,12 @@
 * Audio cues telling user directions
 * Moving guide that user can follow
 
-## Menu **[Implemented]**
-* A drop-down menu that has a list of locations you can explore.
+## Menu 
+* A menu that has a list of locations you can explore. **[Implemented]**
+![Menu](https://i.imgur.com/Hl73phn.jpg)
 * An information box that displays general information like location, date and time, elevation, etc.
 * A menu to change various settings such as controller sensitivity, walking sensitivity, lighting, etc.
+
 
 ## Controller Interface **[Implemented]**
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
